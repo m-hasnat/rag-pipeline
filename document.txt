@@ -1,0 +1,55 @@
+### **Lesson 1: What is AI?**
+
+Artificial Intelligence, is a field in computer science that's all about building machines or software that can do things we normally associate with human intelligence. That includes stuff like understanding language (like Siri or Google Assistant), recognizing images or faces (like tagging people in photos), making predictions (like Netflix suggesting shows or banks predicting credit risk), or even playing games and driving cars.
+
+There are two main types of AI. The one we use most today is **Narrow AI (ANI)**—it's really good at doing one specific thing, like translating text, filtering spam emails, or spotting tumors in medical images. But it's not actually "thinking" or understanding the way a person would—it's just doing a very focused job based on data.
+
+Then there's **General AI (AGI)**, which is more of a future goal. That would be AI that can actually think and learn across different topics like a human—basically, it could switch between completely different tasks and still perform well. That kind of AI doesn't exist yet.
+
+### **Lesson 2: Machine Learning**
+
+Most practical machine learning systems work today by **Supervised Learning,** where the goal is to learn a mapping from **input (A) to output (B)**—for example, classifying an email as spam or not, converting audio to text, or recognizing objects in images.
+
+Given a image of a cup, detecting If the Cup Is Broken (Supervised Learning Example)
+
+Today machine learning or training an AI model is driven by access to large dataset, increased computing power and advanced algorithms (deep learning).
+
+Deep learning is a type of machine learning that uses neural networks with lots of layers to learn complex patterns from big datasets. Unlike traditional ML, it doesn't need us to design features — the model figures out important features by itself. It's great for things like recognizing images, understanding speech, and processing language.
+
+Basically, deep learning works kind of like the human brain, with layers of "neurons" that each pick up more detailed info step-by-step. This makes it really good at handling messy data like photos or audio. The downside is it usually needs a lot of data and computing power to work well.
+
+Neural Network for Predicting Toy Sales Example
+
+### **Lesson 3: AI depends on data**
+
+AI depends heavily on data—that's what makes it work well. There are two main types of data: **structured data**, which is organized in rows and columns like spreadsheets or databases, and **unstructured data**, which includes things like images, audio, video, and text. Data can come from many sources such as sensors, logs, web scraping, user actions, or purchases. It's not just about having a lot of data; the quality matters more. The data needs to be clean, labeled, and relevant. For example, when predicting house prices, important features might be the size of the house, its location, and how old it is.
+
+### **Lesson 4: AI Terminology**
+
+There are a few key terms to know in AI.
+
+- **Machine Learning** means algorithms that learn from data to make predictions or decisions.
+- **Data Science** focuses on extracting insights from data through reports or dashboards.
+- **Deep Learning** is a type of machine learning that uses neural networks with many layers to find complex patterns.
+- **Supervised learning** is a type of machine learning where the model learns from labeled data (input A paired with correct output B).
+- **Unsupervised learning** finding patterns without labeled data
+- **Reinforcement learning** learning by trial and error using rewards. Understanding these terms helps make sense of how AI works and the different approaches involved.
+- **Transfer Learning:** A technique where a model trained on one task is adapted for another related task, saving time and data.
+- **Neural Networks:** Computational models inspired by the brain, made up of layers of nodes ("neurons") that process and transform data.
+- **Training Data:** The dataset used to teach an AI model.
+- **Testing Data:** Separate data used to evaluate how well the trained model performs on new, unseen examples.
+- **Natural Language Processing (NLP):** The branch of AI that deals with understanding and generating human language, like chatbots or translation apps.
+- **Large Language Models (LLMs):** Massive deep learning models trained on huge amounts of text data. They can generate, summarize, translate, and understand human language
+- **Generative AI:** AI systems that can create new content—like text, images, music, or videos—based on what they've learned.
+
+### **Lesson 5: What is an AI Company?**
+
+Having a machine learning model doesn't automatically make a company an AI company. Real AI companies go further—they strategically collect data (sometimes even by offering free tools just to get more data), break down data silos by unifying storage, and identify which processes can be automated with AI. They also hire the right people like ML engineers, data engineers, and product managers who understand AI. Plus, they adjust their team and organizational structure to support AI development. Just like internet companies succeeded by rethinking their business around the internet, AI companies need to do the same with AI.
+
+### **Lesson 6: What ML Can and Cannot Do**
+
+A good rule of thumb is: if a human can do something in less than a second just by thinking about it, then machine learning will probably be able to do it soon. ML is really good at things like sorting requests, detecting spam, transcribing voice, recognizing objects, and spotting defects. But it struggles with things that need reasoning, long-term planning, creativity, handling unusual edge cases, or complex conversations that require multiple steps.
+
+AI has had big wins like detecting objects in self-driving cars and diagnosing diseases from X-rays when there's lots of training data. But it struggles when the datasets are small, with unusual edge cases, or unexpected inputs like rotated images. The main takeaway is that AI's performance really depends on how well the training data matches what it faces in the real world.
+
+Using deep learning to predict things like product demand works by feeding inputs like price, ads, and shipping speed into a neural network, which then predicts demand. The cool part is the network can automatically discover hidden factors—like how affordable or well-known a product is—without us having to label those features. The model figures out these insights on its own.

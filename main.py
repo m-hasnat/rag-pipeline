@@ -1,0 +1,32 @@
+import warnings
+warnings.filterwarnings("ignore")
+
+from rag.loader import document_loader, chunks_splitter, char_splitter
+from rag.vectorstore import retrieve_chunks
+from rag.chain import build_chain
+
+
+def main():
+    pages = document_loader()
+    pages_md_split = chunks_splitter(pages)
+    pages_char_split = char_splitter(pages_md_split)
+
+    persist_directory = "./ai-lessons-vectorstore"
+    vectorstore = retrieve_chunks(persist_directory, pages_char_split)
+
+    retriever = vectorstore.as_retriever(
+        search_type="similarity",
+        search_kwargs={"k": 2}
+    )
+
+    question = "What is deep learning?"
+    chain = build_chain(retriever)
+
+    generation = chain.invoke(question)
+    print("-----------")
+    print(generation)
+    print("-----------")
+
+
+if __name__ == "__main__":
+    main()
