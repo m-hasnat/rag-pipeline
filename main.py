@@ -5,6 +5,14 @@ from rag.loader import document_loader, chunks_splitter, char_splitter
 from rag.vectorstore import retrieve_chunks
 from rag.chain import build_chain
 
+def chat_loop(chain):
+    print("Ask me anything about the AI course. Type 'quit' to exit.\n")
+    while True:
+        question = input("You: ")
+        if question.lower() == "quit":
+            break
+        response = chain.invoke(question)
+        print(f"\nAI: {response}\n")
 
 def main():
     pages = document_loader()
@@ -19,14 +27,9 @@ def main():
         search_kwargs={"k": 2}
     )
 
-    question = "What is deep learning?"
     chain = build_chain(retriever)
-
-    generation = chain.invoke(question)
-    print("-----------")
-    print(generation)
-    print("-----------")
-
+    chat_loop(chain)
 
 if __name__ == "__main__":
     main()
+
